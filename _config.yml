@@ -1,0 +1,12 @@
+
+title: "我们的小小日记"
+description: "记录生活，收藏时光。"
+author: "My Journal"
+
+theme: minima
+
+markdown: kramdown
+permalink: /:year/:month/:day/:title/
+
+plugins:
+  - jekyll-feed
