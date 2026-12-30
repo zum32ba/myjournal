@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101225">
+  <meta name="description" content="A little universe of moments, photographs and memories.">
+  <title>Moonlit Journal — 我们的小小日记</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="回到首页"><span class="brand-mark">✦</span> MOONLIT JOURNAL</a>
+    <nav aria-label="主导航">
+      <a href="#gallery">GALLERY</a>
+      <a href="#about">ABOUT</a>
+    </nav>
+    <button class="menu-button" id="menuButton" aria-label="打开菜单">☰</button>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="eyebrow-line"></span> A LITTLE UNIVERSE OF MEMORIES</p>
+        <h1>把日子，收藏成<span>星光。</span></h1>
+        <p class="hero-sub">Some moments are too lovely to let them fade.</p>
+        <div class="hero-actions">
+          <a class="primary-button" href="#gallery">探索记忆 <span>↗</span></a>
+          <span class="small-note">慢慢看，不着急。</span>
+        </div>
+      </div>
+      <div class="hero-orbit" aria-hidden="true">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="moon"></div><span class="orbit-star star-a">✦</span><span class="orbit-star star-b">✧</span>
+        <span class="orbit-caption">MEMORIES<br>IN BLOOM</span>
+      </div>
+      <div class="hero-bottom"><span>SCROLL TO WANDER</span><span class="scroll-line"></span><span>01 — 03</span></div>
+    </section>
+
+    <section class="intro section-wrap reveal" id="about">
+      <p class="section-kicker">A NOTE TO MYSELF</p>
+      <div class="intro-grid">
+        <h2>生活不是一条<br>需要赶到终点的路。</h2>
+        <div class="intro-text">
+          <p>这里放着一些不想忘记的瞬间。一次散步、一场日落、一顿晚餐，或只是某个平凡日子里突然出现的好心情。</p>
+          <p class="muted">This is a place for little things that mean a lot.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery-section section-wrap" id="gallery">
+      <div class="section-heading reveal">
+        <div><p class="section-kicker">THE PHOTO ARCHIVE</p><h2>拾起一些<span>片刻</span></h2></div>
+        <p class="heading-aside">A collection of<br>days &amp; feelings.</p>
+      </div>
+      <div class="filters reveal" role="group" aria-label="相册分类筛选">
+        <button class="filter active" data-filter="all">全部 <span>06</span></button>
+        <button class="filter" data-filter="life">日常</button>
+        <button class="filter" data-filter="travel">旅行</button>
+        <button class="filter" data-filter="moments">片刻</button>
+      </div>
+      <div class="gallery-grid" id="galleryGrid">
+        <button class="photo-card photo-tall reveal" data-category="life" data-title="窗边的午后" data-date="2026.12.30" data-desc="给忙碌的日子留一点空白。" data-image="assets/images/photo-01.svg">
+          <span class="photo-image"><img src="assets/images/photo-01.svg" alt="窗边的午后"></span><span class="photo-meta"><span><b>窗边的午后</b><small>DAILY LIFE · 2026.12.30</small></span><i>↗</i></span>
+        </button>
+        <button class="photo-card photo-wide reveal" data-category="travel" data-title="去看海的路上" data-date="2026.10.18" data-desc="风从海的方向吹来，时间也慢了下来。" data-image="assets/images/photo-02.svg">
+          <span class="photo-image"><img src="assets/images/photo-02.svg" alt="去看海的路上"></span><span class="photo-meta"><span><b>去看海的路上</b><small>TRAVEL · 2026.10.18</small></span><i>↗</i></span>
+        </button>
+        <button class="photo-card reveal" data-category="moments" data-title="城市入夜" data-date="2026.09.06" data-desc="灯亮起来的时候，城市有了另一种温柔。" data-image="assets/images/photo-03.svg">
+          <span class="photo-image"><img src="assets/images/photo-03.svg" alt="城市入夜"></span><span class="photo-meta"><span><b>城市入夜</b><small>SMALL MOMENTS · 2026.09.06</small></span><i>↗</i></span>
+        </button>
+        <button class="photo-card reveal" data-category="life" data-title="一页读书时间" data-date="2026.08.21" data-desc="读到喜欢的句子，就把它留在这里。" data-image="assets/images/photo-04.svg">
+          <span class="photo-image"><img src="assets/images/photo-04.svg" alt="一页读书时间"></span><span class="photo-meta"><span><b>一页读书时间</b><small>DAILY LIFE · 2026.08.21</small></span><i>↗</i></span>
+        </button>
+        <button class="photo-card photo-tall reveal" data-category="travel" data-title="山间的风" data-date="2026.07.12" data-desc="走到高处，烦恼好像也变轻了一点。" data-image="assets/images/photo-05.svg">
+          <span class="photo-image"><img src="assets/images/photo-05.svg" alt="山间的风"></span><span class="photo-meta"><span><b>山间的风</b><small>TRAVEL · 2026.07.12</small></span><i>↗</i></span>
+        </button>
+        <button class="photo-card reveal" data-category="moments" data-title="晚餐之后" data-date="2026.06.03" data-desc="普通的一天，也有值得记住的部分。" data-image="assets/images/photo-06.svg">
+          <span class="photo-image"><img src="assets/images/photo-06.svg" alt="晚餐之后"></span><span class="photo-meta"><span><b>晚餐之后</b><small>SMALL MOMENTS · 2026.06.03</small></span><i>↗</i></span>
+        </button>
+      </div>
+      <p class="gallery-hint reveal"><span>✦</span> 点击任意照片，打开这一段记忆。</p>
+    </section>
+
+    <section class="quote-section reveal">
+      <span class="quote-star">✧</span>
+      <blockquote>“我们用照片记住风景，<br>也用文字记住当时的自己。”</blockquote>
+      <p>KEEP THE LITTLE THINGS</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand" href="#home"><span class="brand-mark">✦</span> MOONLIT JOURNAL</a>
+    <span>Made of little moments · <span id="year"></span></span>
+    <a href="#home">BACK TO TOP ↑</a>
+  </footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="照片详情">
+    <button class="lightbox-close" id="lightboxClose" aria-label="关闭">×</button>
+    <button class="lightbox-arrow prev" id="prevPhoto" aria-label="上一张">←</button>
+    <div class="lightbox-content">
+      <img id="lightboxImage" src="" alt="">
+      <div class="lightbox-caption"><p id="lightboxDate"></p><h2 id="lightboxTitle"></h2><span id="lightboxDesc"></span></div>
+    </div>
+    <button class="lightbox-arrow next" id="nextPhoto" aria-label="下一张">→</button>
+    <p class="lightbox-counter" id="lightboxCounter"></p>
+  </div>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
